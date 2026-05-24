@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="31968f35-b504-4896-abce-adf222983f04">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СБ_УровниПодготовки" category="Object">
+				<xr:TypeId>9f264466-184b-4d9d-b4ac-aa7b22d3174c</xr:TypeId>
+				<xr:ValueId>bff8b7d2-43bc-4ac0-a9e9-f28ed3a7f612</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СБ_УровниПодготовки" category="Ref">
+				<xr:TypeId>61e8a46a-df0a-4ebf-a6a0-3c92d98e1d11</xr:TypeId>
+				<xr:ValueId>54fcef6c-add7-4bf5-ac1d-aa79700bc9a8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СБ_УровниПодготовки" category="Selection">
+				<xr:TypeId>a9a60bda-0ca5-435a-b6dc-c1d9d450cf4b</xr:TypeId>
+				<xr:ValueId>1739c104-2948-438c-ab18-9067cb85563a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СБ_УровниПодготовки" category="List">
+				<xr:TypeId>64c8b004-e718-4deb-8aed-25da6fcef6a3</xr:TypeId>
+				<xr:ValueId>47f32c67-8a1a-45c8-ad6a-91ad968f00db</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СБ_УровниПодготовки" category="Manager">
+				<xr:TypeId>076caab9-ecf5-4721-884a-9c048f025d0d</xr:TypeId>
+				<xr:ValueId>4c3987e0-d832-476e-917b-b13dbffd825b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СБ_УровниПодготовки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a6530853-01bd-444c-9dd2-eb8477103872</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

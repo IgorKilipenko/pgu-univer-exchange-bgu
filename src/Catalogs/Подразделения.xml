@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="525a8430-a114-4709-8129-2e6f27dfd356">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Подразделения" category="Object">
+				<xr:TypeId>36dde390-ee9e-4122-9214-95e580111fff</xr:TypeId>
+				<xr:ValueId>85dedc6b-1870-4271-9acb-01e9d211aef3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Подразделения" category="Ref">
+				<xr:TypeId>689c8134-1146-43e0-9082-eb9c83c4b267</xr:TypeId>
+				<xr:ValueId>766c88ad-e5dd-44a6-b540-6efb3319fa34</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Подразделения" category="Selection">
+				<xr:TypeId>551bec89-d213-4df9-aef0-29c403bc0cb4</xr:TypeId>
+				<xr:ValueId>ac073015-99b0-4dcc-8727-9a4eefc190e5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Подразделения" category="List">
+				<xr:TypeId>9e33d38a-eed0-4393-9bae-3452855d457a</xr:TypeId>
+				<xr:ValueId>d6dc9d18-1391-4722-bcba-52486d8146e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Подразделения" category="Manager">
+				<xr:TypeId>f42300a1-d553-40e4-bf23-c72da0d19c33</xr:TypeId>
+				<xr:ValueId>7a81a15b-9163-4dd1-a726-3cba8ce0ea06</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Подразделения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>add54317-f810-4e79-af7e-7828f095456f</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="294efaa7-ac0a-46bd-9b7c-f9fa88f118be">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.Подразделения.ДополнительныеРеквизиты" category="TabularSection">
+						<xr:TypeId>3d321413-0a3b-45e6-8c35-89c5bcf7f691</xr:TypeId>
+						<xr:ValueId>36410466-39f7-4e47-8914-a5f1e7520753</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.Подразделения.ДополнительныеРеквизиты" category="TabularSectionRow">
+						<xr:TypeId>07b28636-524b-4d18-9c40-0a080c0e56b8</xr:TypeId>
+						<xr:ValueId>be0588eb-54f4-4aaf-8aaf-ba13d32ffa06</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДополнительныеРеквизиты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>938bcc9d-c5f2-4128-b793-07b0037d4bb6</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="eb93b7ec-cd4a-43ab-af35-a0ab6d560c86">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Свойство</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>11145b4f-e36a-4c18-813a-842c01471fe6</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="fc07c2a7-b551-48b8-b51f-6bc02c280380">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Значение</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>c5f5cb36-f56d-4fa3-a458-045c167cf5a8</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:Characteristic.ДополнительныеРеквизитыИСведения</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

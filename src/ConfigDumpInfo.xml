@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.ВидыДокументовФизическихЛиц" id="b77a5ea6-241c-402f-8436-1ac81eacbcd9" configVersion="5ad6c0cbabd392d7a876187067359c290035dbe9"/>
+		<Metadata name="Catalog.ВидыДокументовФизическихЛиц.Predefined" id="b77a5ea6-241c-402f-8436-1ac81eacbcd9.1c" configVersion="053c3022194d386414769d94054e49b0e89116f0"/>
+		<Metadata name="Catalog.ВидыКонтактнойИнформации" id="62af8b21-ea1d-48ba-8f2d-acc950880354" configVersion="376a1654f78c013e6f23f1ad615c0bd3c638eb5c"/>
+		<Metadata name="Catalog.ВидыКонтактнойИнформации.Predefined" id="62af8b21-ea1d-48ba-8f2d-acc950880354.1c" configVersion="cdc1255f8affaff3d8ef58c7a3748ec3c1b5965f"/>
+		<Metadata name="Catalog.ВидыПриказовОбразование" id="87e80d48-bd32-4cdc-9e34-a696f199404a" configVersion="46f8a73f8864a3f71943d3480176edfac015ba23"/>
+		<Metadata name="Catalog.Договоры" id="e85b5eb4-5658-4842-b4b2-58baace35d93" configVersion="07cdd73c2409fbf8a053a25859d32b190b68d292">
+			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей.Attribute.Дата" id="2decc151-18be-4d3a-b49b-944c93657afc"/>
+			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей.Attribute.ГодОбучения" id="34afcf24-c7b7-4c1a-9dfd-c60a00498c67"/>
+			<Metadata name="Catalog.Договоры.Attribute.Контрагент" id="4a026da3-dae3-45c1-89fb-a026a4a5c502"/>
+			<Metadata name="Catalog.Договоры.Attribute.ДатаПомещенияВАрхив" id="54098f36-b679-43a1-b3c2-a73f9c4db370"/>
+			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей" id="63c439ed-bb17-4539-a3f2-62b60c93f369"/>
+			<Metadata name="Catalog.Договоры.Attribute.ВАрхиве" id="68e6f2c0-cff2-4782-b2df-0454980fa8a3"/>
+			<Metadata name="Catalog.Договоры.Attribute.СБ_УровеньПодготовки" id="92520c83-2d75-4fe3-9819-1f62207c1666"/>
+			<Metadata name="Catalog.Договоры.Attribute.СБ_ФормаОбучения" id="a726f83d-6a0f-4844-ac80-0614cd1cdc3f"/>
+			<Metadata name="Catalog.Договоры.Attribute.ДатаДоговора" id="acd24253-5196-4bf2-b79a-096542fba902"/>
+			<Metadata name="Catalog.Договоры.TabularSection.Контрагенты" id="d61818f9-5906-4441-91e1-2cd208542a30"/>
+			<Metadata name="Catalog.Договоры.TabularSection.Контрагенты.Attribute.Контрагент" id="d9b7c3d6-c030-4d75-ba0e-6a3597e08293"/>
+			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей.Attribute.Сумма" id="dc401d22-b598-43ca-aa4b-3c7b07a1ffea"/>
+			<Metadata name="Catalog.Договоры.Attribute.СБ_ПолнаяСтоимостьОбучения1СУниверситет" id="de7e9462-d30d-4d60-9fad-0da2de9f5049"/>
+			<Metadata name="Catalog.Договоры.Attribute.НомерДоговора" id="e361ef24-2c93-49c6-a584-dcafdff9b9c3"/>
+			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей.Attribute.ПериодОплаты" id="f9368e9a-c2bb-4d61-89c9-37c51119886a"/>
+			<Metadata name="Catalog.Договоры.Attribute.Организация" id="faae6a32-b453-41b4-aba4-e179162c9e5f"/>
+		</Metadata>
+		<Metadata name="Catalog.ЗначенияСвойствОбъектов" id="b0863c93-1b3b-4b96-8473-3ab5ccb46990" configVersion="016bae4f6b1f853b8d755203bb8c5636b0982717"/>
+		<Metadata name="Catalog.Контрагенты" id="64061280-d6e1-4d0a-8503-08771ca19766" configVersion="6f1d385fd4fe12f57fb2aaef71bc7fa4586a5d91">
+			<Metadata name="Catalog.Контрагенты.TabularSection.КонтактнаяИнформация" id="0b16c3a6-3e3e-4d83-bb85-2e2b8aac3ddc"/>
+			<Metadata name="Catalog.Контрагенты.TabularSection.КонтактнаяИнформация.Attribute.Вид" id="32abb9ab-704c-4535-994c-210ad4a6f6b2"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.СБ_КодУниверситет" id="3ca5e5c5-3d10-4ced-aa75-096aba81328c"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.КПП" id="6ac5d237-e539-4041-aee7-f16a1ed7c497"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ВидКонтрагента" id="845fb82d-9258-4c24-9616-6e476f8946ee"/>
+			<Metadata name="Catalog.Контрагенты.TabularSection.КонтактнаяИнформация.Attribute.Тип" id="8fe494ca-b061-40d5-953b-2d152bf09f6b"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ЮридическоеФизическоеЛицо" id="949e87a9-9b12-4b59-bc56-f274a72a9385"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="952f8861-3639-424d-b5bd-74dbf7910dd7"/>
+			<Metadata name="Catalog.Контрагенты.TabularSection.КонтактнаяИнформация.Attribute.Значение" id="cceba481-2c8b-4dab-85d9-760b14337b64"/>
+		</Metadata>
+		<Metadata name="Catalog.Организации" id="3f39f843-4406-42f1-820d-355fcf5ff632" configVersion="4c820cb226fb8e266ebf67b0a2901383c4956975"/>
+		<Metadata name="Catalog.Подразделения" id="525a8430-a114-4709-8129-2e6f27dfd356" configVersion="d26e11001fd7ec864690e926ca4a7c1f8a402cff">
+			<Metadata name="Catalog.Подразделения.TabularSection.ДополнительныеРеквизиты" id="294efaa7-ac0a-46bd-9b7c-f9fa88f118be"/>
+			<Metadata name="Catalog.Подразделения.TabularSection.ДополнительныеРеквизиты.Attribute.Свойство" id="eb93b7ec-cd4a-43ab-af35-a0ab6d560c86"/>
+			<Metadata name="Catalog.Подразделения.TabularSection.ДополнительныеРеквизиты.Attribute.Значение" id="fc07c2a7-b551-48b8-b51f-6bc02c280380"/>
+		</Metadata>
+		<Metadata name="Catalog.Пользователи" id="c1c08509-285c-4038-956d-8ecacd582812" configVersion="0cfac172701870c17450e5b2ea3f0bd44aeebc17"/>
+		<Metadata name="Catalog.СБ_УровниПодготовки" id="31968f35-b504-4896-abce-adf222983f04" configVersion="62958f939a300015624b8ebedf2a3bfc207c6af8"/>
+		<Metadata name="Catalog.СтраныМира" id="65b6aac6-47ca-4722-8406-ae3ff45a25f2" configVersion="0ff50b885fc5971175c0d33262ee9b85bab13875"/>
+		<Metadata name="Catalog.Студенты" id="43ce43fb-62e8-4f9a-9fae-4071e063bde5" configVersion="e4a89e6f996488d821fd6fd7f577be7b493363f6">
+			<Metadata name="Catalog.Студенты.Attribute.ВАрхиве" id="011ea06c-22ed-423c-b1dc-333cbf4ccb58"/>
+			<Metadata name="Catalog.Студенты.Attribute.Контрагент" id="9e6de0ec-2d2e-49f5-9cae-0e09dbf3e825"/>
+		</Metadata>
+		<Metadata name="Catalog.ФизическиеЛица" id="3661299d-5c46-4716-bcbd-ed146bf8ab24" configVersion="9da5cd65733b838521b3c9d6395f0314e86cf4fc">
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.ДатаРождения" id="1382101f-2184-4933-8a35-2c9b099c5a15"/>
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.СтранаРегистрации" id="26991c4d-d234-492a-92b0-cadafc94d32c"/>
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.СтраховойНомерПФР" id="44861939-e6e1-4a3e-9fa1-214d34a78d07"/>
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.Пол" id="94e8ece8-26ca-4776-a2f9-92506a2b338d"/>
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.МестоРождения" id="bd51b7e1-53a3-448e-9967-25dd8b80b9f1"/>
+		</Metadata>
+		<Metadata name="Catalog.ЮридическиеЛица" id="9ff0a33b-d980-4239-a883-14e0332987bf" configVersion="87864679a78946ccac2689a7324f7b8c1eae42b4">
+			<Metadata name="Catalog.ЮридическиеЛица.Attribute.ИНН" id="13e300b4-c8bb-40bf-b0f8-1367ae5b0f8b"/>
+			<Metadata name="Catalog.ЮридическиеЛица.Attribute.КПП" id="74888221-2989-464d-bdcd-9ed439c35d56"/>
+		</Metadata>
+		<Metadata name="ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения" id="85ca136e-79f3-40cd-9097-b4a739ac3215" configVersion="8307341543269f802d583d583adf8c756c626cf3"/>
+		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал" id="67a2443e-c51e-409d-917a-395b82a678e8" configVersion="76b56d8fa3a6c20fb8cfa8996a22b37711eb45d9"/>
+		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал.Module" id="67a2443e-c51e-409d-917a-395b82a678e8.0" configVersion="4ae5dc15abea33ce7da3f023570d49685d863423"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменКампус" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f" configVersion="801c8729bf567837c8237d19b65365c504e80138"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменКампус.Module" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f.0" configVersion="66a557cb7572005e431c63c01c1950762883a6ce"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46" configVersion="febd3dfa189e9713fbc05c82ee8a3c8ed540e93d"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="bbdd7d35b28c5e37f4b1a9abf828312a7c7e840f"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности" id="9026520b-fe53-401e-b427-df8ba9b79699" configVersion="7e2804c954ec901c5f49d5dc04cb54d89ead6202"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="0049c8b7b8caae9c4db07ae803f780569857737d"/>
+		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
+		<Metadata name="CommonPicture.СостояниеПользователя05" id="d6f57209-489e-4c49-8ca0-313e93c9b0ba" configVersion="ebd0953b5cf3372c21006c44e36ade7653d7380b"/>
+		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="76e01d168536159c7fa80cfad60c407d7012b4ca"/>
+		<Metadata name="Constant.СБ_Шина_ДлительностьХраненияЗаписейВРегистреОчереди" id="02db6eaa-e11d-499a-b9f0-dff0bda3ed59" configVersion="dfa8688804323b1d2e77df92c54486f96f319381"/>
+		<Metadata name="Constant.СБ_Шина_КодОтправителя" id="da4c2502-1dbc-42e8-b029-cdcffa439f76" configVersion="93d16a13a081e5781ce34dbd5e0d81b700bf841e"/>
+		<Metadata name="Constant.СБ_Шина_ПользовательДляЗадачКритическихОшибокШины" id="5e0cda90-e530-48a3-8ee9-d56eed9ef862" configVersion="71e1b2ade74f4c9120e7d6ef898ed98d6a83ba69"/>
+		<Metadata name="DefinedType.СБ_Шина_ОбъектОбмена" id="0c9a315e-547a-459b-ba38-bde4a0d1a61f" configVersion="4a25b37b3432aab751f0ef00d037363ba5b88e3b"/>
+		<Metadata name="Document.НачислениеДоходовБудущихПериодовОбразование" id="cee4a96b-f255-431b-b3fa-baa4479f2a37" configVersion="1e9e5d91c21450204d7c11c10bf6de58cd1c28f6"/>
+		<Metadata name="Document.НачислениеДоходовБудущихПериодовОбразование.Form.ФормаДокумента" id="1da12ae0-43ff-4e51-a1e7-8f2c2b4752ad" configVersion="2e68d2619750619da004881c35205de19b35c63a"/>
+		<Metadata name="Document.НачислениеДоходовБудущихПериодовОбразование.Form.ФормаДокумента.Form" id="1da12ae0-43ff-4e51-a1e7-8f2c2b4752ad.0" configVersion="5e18bd6a6e5ce1841468bfe3a8c7bd46b9b61e35"/>
+		<Metadata name="Document.НачислениеДоходовБудущихПериодовОбразование.ObjectModule" id="cee4a96b-f255-431b-b3fa-baa4479f2a37.0" configVersion="9eb534e8b42484cd80a200209af14ed6d0fd7e23"/>
+		<Metadata name="Document.ПриказОбразование" id="a534af18-085a-43f8-bb08-b971c189e648" configVersion="59a167f0884d53bc5d16b8adc6934baa008dae82">
+			<Metadata name="Document.ПриказОбразование.TabularSection.ДополнительныеРеквизиты.Attribute.Значение" id="205ed60e-19b1-4907-9957-1d6f5b2182bd"/>
+			<Metadata name="Document.ПриказОбразование.Attribute.ВидПриказа" id="35b4b4a1-2fcd-4900-974e-b3839a8d6afe"/>
+			<Metadata name="Document.ПриказОбразование.TabularSection.ДополнительныеРеквизиты.Attribute.Свойство" id="3907fd3f-d014-49a5-b837-6866eccbfb85"/>
+			<Metadata name="Document.ПриказОбразование.Attribute.Ответственный" id="5c7e9038-0abd-4d28-951f-31f96cc12136"/>
+			<Metadata name="Document.ПриказОбразование.Attribute.Факультет" id="7a269f54-cb6d-405e-8c70-0641581db155"/>
+			<Metadata name="Document.ПриказОбразование.TabularSection.ДополнительныеРеквизиты" id="cb7c49b8-023b-4f28-bea1-af490ed035b3"/>
+			<Metadata name="Document.ПриказОбразование.Attribute.ДатаНачалаДействия" id="fceb1563-637c-4af5-aa11-52e0c7898e8e"/>
+		</Metadata>
+		<Metadata name="Document.ПриказОбразование.Form.ФормаДокумента" id="ed7531b7-9b49-4b75-a22c-9556050c30d2" configVersion="c68a3090d3089474c0dfba9e6e15df6c3bd5edeb"/>
+		<Metadata name="Document.ПриказОбразование.Form.ФормаДокумента.Form" id="ed7531b7-9b49-4b75-a22c-9556050c30d2.0" configVersion="e8e5780fdea5b371d326c6b245e0aec48995ba53"/>
+		<Metadata name="Enum.ВидыДоговоровКонтрагентов" id="1a864053-b4b9-41fb-becb-f6a77d4c3a95" configVersion="4d1026cf4b3625255076c866574852dfe74286ac">
+			<Metadata name="Enum.ВидыДоговоровКонтрагентов.EnumValue.СПокупателем" id="511e8afc-464d-464b-9095-0a9837dada58"/>
+		</Metadata>
+		<Metadata name="Enum.ПолФизическогоЛица" id="97fd0eca-7772-469c-b3ff-c55f8165be0a" configVersion="09fa306ee533176378ba63c12ef0ad7073022e26"/>
+		<Metadata name="Enum.СБ_Шина_НаправлениеСообщения" id="cbe8e26b-434d-4023-b24f-7d2b646671af" configVersion="104280bfa12c4ac31bba6d3df862fcc4a80f047e">
+			<Metadata name="Enum.СБ_Шина_НаправлениеСообщения.EnumValue.Полученное" id="2f36151a-8ab3-4fe0-9edd-4170832e8c7e"/>
+			<Metadata name="Enum.СБ_Шина_НаправлениеСообщения.EnumValue.Отправленное" id="5a6690e5-04d7-4b81-83bf-85e866db9a13"/>
+		</Metadata>
+		<Metadata name="Enum.СБ_Шина_СостоянияОбъектовОбмена" id="83747767-e214-44c7-8825-84b9c6ed230b" configVersion="dada014fe8768b16128a228c42da6836cbe2e48c">
+			<Metadata name="Enum.СБ_Шина_СостоянияОбъектовОбмена.EnumValue.ОшибкаОбработки" id="347c94b4-af49-4a51-8c8c-7fa35c45678a"/>
+			<Metadata name="Enum.СБ_Шина_СостоянияОбъектовОбмена.EnumValue.Обработан" id="936d795e-bd1b-4bdc-b328-9f3c7781a2de"/>
+			<Metadata name="Enum.СБ_Шина_СостоянияОбъектовОбмена.EnumValue.Отправлен" id="b854bf90-f844-43aa-bb8b-0117c45fd386"/>
+		</Metadata>
+		<Metadata name="Enum.ТипыКонтактнойИнформации" id="bf9a9d05-ce01-4597-a47f-2d760337e867" configVersion="1cfa1d0d26722af02dbe94def12d533748d7c9e5">
+			<Metadata name="Enum.ТипыКонтактнойИнформации.EnumValue.Адрес" id="8b11b59a-3fe4-463f-8e79-7077663936ef"/>
+		</Metadata>
+		<Metadata name="Enum.ФормыОбученияСтудентов" id="55af0d03-55e8-40ca-b08c-49d7bf1b9be2" configVersion="e6af2f6c1fc281767a5edb14782b50b916aa08ee"/>
+		<Metadata name="Enum.ЮрФизЛицо" id="37732d5f-c3b8-4571-af3a-b03fd174e25b" configVersion="2f4d781f4338bb110ed7459f75c0f4be12e51ade">
+			<Metadata name="Enum.ЮрФизЛицо.EnumValue.ЮрЛицо" id="2e8e5410-7311-460f-bf5c-d6880f88c5f6"/>
+			<Metadata name="Enum.ЮрФизЛицо.EnumValue.ФизЛицо" id="f1cc9df0-c776-45de-b3e3-6522f5151152"/>
+		</Metadata>
+		<Metadata name="EventSubscription.СБ_Шина_ОтправитьСостояниеОбработки_ПриЗаписи" id="897ed3fe-cc58-41d8-a1ca-015c531aabdb" configVersion="43df1b9d02c7419ed77c5051c952831919524d99"/>
+		<Metadata name="EventSubscription.СБ_Шина_ОчередьСообщений_ПриЗаписи" id="3524d52b-6f74-43d5-81b0-585f3d25cbbb" configVersion="7b37a78b537be45c15ab5a55921cb4c43b5829ba"/>
+		<Metadata name="InformationRegister.ГражданствоФизическихЛиц" id="f00a8807-694d-4959-8f52-3625015d98cd" configVersion="205426c0f653a1ba28c955e53356b9be7df302cb">
+			<Metadata name="InformationRegister.ГражданствоФизическихЛиц.Dimension.ФизическоеЛицо" id="2a71de16-824c-4d19-9bbf-0810588ca9c5"/>
+			<Metadata name="InformationRegister.ГражданствоФизическихЛиц.Resource.Страна" id="eeed4bd3-9408-49b8-bb74-56ac61f3c9c3"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ДокументыФизическихЛиц" id="b6ed6497-8b0b-4a57-94f4-f0850d2f9152" configVersion="598482161463218ad3d2218f845d8386be8e8486">
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Resource.Номер" id="1f05ec90-4b3a-4e0d-82be-d51cabd38f96"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Resource.ДатаВыдачи" id="215c4614-e0ef-4758-9b3b-79056ca8b11e"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Resource.КодПодразделения" id="456cf68d-732e-4c37-a8cc-1ff39e87a3e7"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Dimension.Физлицо" id="49715fdb-2902-4d41-a46a-959e30c0a914"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Resource.ЯвляетсяДокументомУдостоверяющимЛичность" id="53820b70-9ba7-4cda-8e78-5c1fcb6ed6a6"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Dimension.ВидДокумента" id="542e0e94-c236-424c-b9d9-07cfa1e51b3f"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Resource.СрокДействия" id="ad3a2aa4-b570-4584-b20c-4a1fcd87bed4"/>
+			<Metadata name="InformationRegister.ДокументыФизическихЛиц.Resource.Серия" id="f2758833-8285-4012-a66e-9e5bb4a847ab"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПлательщикиПоДоговоруОбразование" id="769e3e1b-8ed2-4d08-adc9-c04d973b155b" configVersion="20ac14089457bae80784aa19c56399a10c11b980">
+			<Metadata name="InformationRegister.ПлательщикиПоДоговоруОбразование.Dimension.Организация" id="0227b8bc-73d4-4617-8931-39924ab519a4"/>
+			<Metadata name="InformationRegister.ПлательщикиПоДоговоруОбразование.Dimension.Студент" id="18fb9196-2a37-4ea0-a6d4-ae8278c661e1"/>
+			<Metadata name="InformationRegister.ПлательщикиПоДоговоруОбразование.Dimension.Договор" id="86712290-c237-442d-a7ef-db96cb817e44"/>
+			<Metadata name="InformationRegister.ПлательщикиПоДоговоруОбразование.Dimension.Контрагент" id="94c24cbf-72e6-4574-8fb5-37bd16441381"/>
+		</Metadata>
+		<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений" id="6cc39f38-ac09-404a-99b2-1612f4b1f689" configVersion="96d3e87578aca054b6dd50194d4bda9dc0887594">
+			<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений.Dimension.УИД_Сообщения" id="2e3193b5-11c5-4bc5-944b-1893acd18479"/>
+			<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений.Dimension.НаправлениеСообщения" id="435b91b7-8fab-4aeb-b74f-3d0784111ecd"/>
+			<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений.Resource.ПараметрыСообщения" id="9f9d179e-fdb7-4d4f-b46c-74b0eddccba1"/>
+			<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений.Resource.ТелоСообщения" id="b3fedfdf-dbf3-4534-b549-7eb78449190f"/>
+		</Metadata>
+		<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений.Form.ФормаЗаписи" id="067372b5-bfce-405b-8da8-13e57d645f6a" configVersion="f70317dac55b439b36c3e4a747e9e8cb1fcbf644"/>
+		<Metadata name="InformationRegister.СБ_Шина_ОчередьСообщений.Form.ФормаЗаписи.Form" id="067372b5-bfce-405b-8da8-13e57d645f6a.0" configVersion="6bd84ef4dcb55d73d794edcf4cf1b2fb4ed4423d"/>
+		<Metadata name="InformationRegister.СБ_Шина_СостоянияОбъектовОбменаШины" id="e64ce243-3381-4342-a8f7-ac3d9c43ff30" configVersion="a4141bf017550e8881baaa9f5814958864c1d3eb">
+			<Metadata name="InformationRegister.СБ_Шина_СостоянияОбъектовОбменаШины.Resource.Состояние" id="a6f6f480-98b2-478e-92c0-7222681f4dd9"/>
+			<Metadata name="InformationRegister.СБ_Шина_СостоянияОбъектовОбменаШины.Dimension.ОбъектОбмена" id="bc1c62e0-cdcd-45a5-bfc2-23b9ecae742a"/>
+			<Metadata name="InformationRegister.СБ_Шина_СостоянияОбъектовОбменаШины.Resource.Примечание" id="d3391524-56a5-46f5-8e5d-c2091d87efdf"/>
+			<Metadata name="InformationRegister.СБ_Шина_СостоянияОбъектовОбменаШины.Dimension.Получатель" id="fc6086a7-1edd-4acf-8437-5cddb3c9d60e"/>
+		</Metadata>
+		<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной" id="208e82e4-f3d7-4b88-a8bd-6223b6e3ae8f" configVersion="2077759adc4653cb422b6a1aca3b065ecb08db8a">
+			<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.IntegrationServiceChannel.Основной_ПроцессИнтеграции_Из_БГУ_В_Универ" id="130358d2-1620-485a-83cd-36f3a1304f90"/>
+			<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.IntegrationServiceChannel.Основной_ОбратнаяСвязь_ОС_Из_БГУ_В_Универ" id="57589352-f1fb-4dee-b883-e7cddd986534"/>
+			<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.IntegrationServiceChannel.Основной_ОбратнаяСвязь_ОС_В_БГУ_Из_Универ" id="86003e8d-a30b-49ff-ba1a-5cf6689b45e1"/>
+			<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.IntegrationServiceChannel.Основной_ПроцессИнтеграции_В_БГУ_Из_Кампус" id="8b148db7-c0db-440d-bfa0-135771f2b13d"/>
+			<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.IntegrationServiceChannel.Основной_ПроцессИнтеграции_Из_Кампус_В_БГУ" id="d872a9a6-37c5-4825-8c0f-02cdf38f9067"/>
+			<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.IntegrationServiceChannel.Основной_ПроцессИнтеграции_В_БГУ_Из_Универ" id="e51874e1-121c-459b-804c-5359c197b1c4"/>
+		</Metadata>
+		<Metadata name="IntegrationService.СБ_ИнтеграцияСШиной.Module" id="208e82e4-f3d7-4b88-a8bd-6223b6e3ae8f.0" configVersion="88fe0e1fde90ad1e8a8dcb29a5e81587cd2d5c3c"/>
+		<Metadata name="Language.Русский" id="5a412f6f-372d-47d5-9b54-3e53d6ab948a" configVersion="10d782200a757b1e9afd80a20e3e0f994a177990"/>
+		<Metadata name="Role.ПолныеПрава" id="c463d2b4-16f5-4a7e-9ce6-646216b8fe27" configVersion="e99c5476a37aa960faf5bfa1fa70e38e6208f45c"/>
+		<Metadata name="Role.ПолныеПрава.Rights" id="c463d2b4-16f5-4a7e-9ce6-646216b8fe27.0" configVersion="682b0baa6fd300b458b5f0cfc6a79dac3c77cc9e"/>
+		<Metadata name="Role.СБ_Шина_ВидимостьСостоянийОбмена" id="bf4249e2-18f1-4fdd-8f4c-c125d3515aa7" configVersion="0f929bbc15f9f6835177475deb3c031186c95437"/>
+		<Metadata name="Role.СБ_Шина_ВидимостьСостоянийОбмена.Rights" id="bf4249e2-18f1-4fdd-8f4c-c125d3515aa7.0" configVersion="e08da2d75a42d4685b15efbabdda6d7c9c1312ec"/>
+		<Metadata name="Role.СБ_Шина_ОсновнаяРоль" id="792fe394-c3f9-4961-a9c7-329625f83ac1" configVersion="9bccab4a9049bc92579f0810306feb7753a52c7c"/>
+		<Metadata name="ScheduledJob.СБ_Шина_ВыполнитьОбработку" id="07a8e743-4bb0-45d7-8387-8feb8c7d807d" configVersion="6519e96df6a68e1a2a4a25320ef2597fd1da0ed8"/>
+		<Metadata name="ScheduledJob.СБ_Шина_ВыполнитьОбработку.Schedule" id="07a8e743-4bb0-45d7-8387-8feb8c7d807d.0" configVersion="f1a80b85e0a5474c79dceeb2767da3b0e8b6e2d1"/>
+		<Metadata name="ScheduledJob.СБ_Шина_ОчиститьУстаревшиеСообщенияОчередиШины" id="31ecb637-5755-408f-99c6-706d3e33438a" configVersion="66d4162370f853e8a379ef0bd04d250f539f972a"/>
+		<Metadata name="StyleItem.ИтогиФонГруппы" id="fa374e3f-c3f9-4af1-a2da-0b6f57e543b4" configVersion="df65d70e246759f4a4661eebe410e9270c211364"/>
+		<Metadata name="StyleItem.ПоясняющийОшибкуТекст" id="ac2e5526-005b-497d-86a8-25c6e761f61f" configVersion="f63b1c147e2bd519dc75841ace46ef0ddd0c5b53"/>
+		<Metadata name="StyleItem.ТекстИнформационнойНадписи" id="2c7120da-c52e-4494-82a7-78f086e3412f" configVersion="66a5c9d39979f1bd346a2379b8544963c8cc13eb"/>
+		<Metadata name="StyleItem.ЦветНедоступноеПоле" id="b697fb29-037d-4f7b-b5fb-11f4cfbb4302" configVersion="cb4ad1758567bdb06cca000fa0e7a753ab76a58f"/>
+		<Metadata name="StyleItem.ЦветФонаВыделения" id="80cdf394-b0bf-49f4-b905-8782a071ce68" configVersion="0ff5a9308c415f1c6e14c7a280d84904f9b27a37"/>
+		<Metadata name="StyleItem.ЦветФонаПредупреждения" id="294f8d8f-40c4-4820-b5d1-000d817ec2e6" configVersion="0861922ca1c48530eab6b9c676a141c304d79864"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

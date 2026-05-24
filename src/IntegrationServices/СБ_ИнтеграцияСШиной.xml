@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<IntegrationService uuid="208e82e4-f3d7-4b88-a8bd-6223b6e3ae8f">
+		<InternalInfo>
+			<xr:GeneratedType name="IntegrationServiceManager.СБ_ИнтеграцияСШиной" category="Manager">
+				<xr:TypeId>200999c4-7665-49d3-abe8-1447ec3971ea</xr:TypeId>
+				<xr:ValueId>565b198f-c95f-4478-afd2-d7d25ad5e904</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СБ_ИнтеграцияСШиной</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Интеграция с шиной (СБ)</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<ExternalIntegrationServiceAddress>http://192.168.59.101:9090/applications/pgu-prod</ExternalIntegrationServiceAddress>
+		</Properties>
+		<ChildObjects>
+			<IntegrationServiceChannel uuid="e51874e1-121c-459b-804c-5359c197b1c4">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.СБ_ИнтеграцияСШиной.Основной_ПроцессИнтеграции_В_БГУ_Из_Универ" category="Manager">
+						<xr:TypeId>9ff69481-4514-49c7-a3ad-7f07c43cd8d3</xr:TypeId>
+						<xr:ValueId>48bb60f3-a94a-46f5-bd1b-c411642e2ba6</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ПроцессИнтеграции_В_БГУ_Из_Универ</Name>
+					<Synonym/>
+					<Comment/>
+					<ExternalIntegrationServiceChannelName>Основной::ПроцессИнтеграции.В_БГУ_Из_Универ</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Receive</MessageDirection>
+					<ReceiveMessageProcessing>Основной_ПроцессИнтеграции_В_БГУ_Из_УниверОбработкаПолученияСообщения</ReceiveMessageProcessing>
+					<Transactioned>false</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+			<IntegrationServiceChannel uuid="130358d2-1620-485a-83cd-36f3a1304f90">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.СБ_ИнтеграцияСШиной.Основной_ПроцессИнтеграции_Из_БГУ_В_Универ" category="Manager">
+						<xr:TypeId>bc69a5bf-0825-4b6c-ac67-568f77a8bf12</xr:TypeId>
+						<xr:ValueId>4e5fed3b-610d-4ba2-a9a3-d23dacc48975</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ПроцессИнтеграции_Из_БГУ_В_Универ</Name>
+					<Synonym/>
+					<Comment/>
+					<ExternalIntegrationServiceChannelName>Основной::ПроцессИнтеграции.Из_БГУ_В_Универ</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Send</MessageDirection>
+					<ReceiveMessageProcessing/>
+					<Transactioned>true</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+			<IntegrationServiceChannel uuid="8b148db7-c0db-440d-bfa0-135771f2b13d">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.СБ_ИнтеграцияСШиной.Основной_ПроцессИнтеграции_В_БГУ_Из_Кампус" category="Manager">
+						<xr:TypeId>7125d824-3222-44ae-b6ff-b04cde9eee4c</xr:TypeId>
+						<xr:ValueId>a7d95c02-a6e1-4a4e-9ae2-34a15ce01747</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ПроцессИнтеграции_В_БГУ_Из_Кампус</Name>
+					<Synonym/>
+					<Comment/>
+					<ExternalIntegrationServiceChannelName>Основной::ПроцессИнтеграции.В_БГУ_Из_Кампус</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Receive</MessageDirection>
+					<ReceiveMessageProcessing>Основной_ПроцессИнтеграции_В_БГУ_Из_КампусОбработкаПолученияСообщения</ReceiveMessageProcessing>
+					<Transactioned>false</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+			<IntegrationServiceChannel uuid="d872a9a6-37c5-4825-8c0f-02cdf38f9067">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.СБ_ИнтеграцияСШиной.Основной_ПроцессИнтеграции_Из_Кампус_В_БГУ" category="Manager">
+						<xr:TypeId>3672228d-13cc-4116-a181-471065d6c149</xr:TypeId>
+						<xr:ValueId>04d8e804-d0ca-44da-a546-df0a630f117e</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ПроцессИнтеграции_Из_Кампус_В_БГУ</Name>
+					<Synonym/>
+					<Comment/>
+					<ExternalIntegrationServiceChannelName>Основной::ПроцессИнтеграции.Из_Кампус_В_БГУ</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Send</MessageDirection>
+					<ReceiveMessageProcessing/>
+					<Transactioned>true</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+			<IntegrationServiceChannel uuid="86003e8d-a30b-49ff-ba1a-5cf6689b45e1">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.СБ_ИнтеграцияСШиной.Основной_ОбратнаяСвязь_ОС_В_БГУ_Из_Универ" category="Manager">
+						<xr:TypeId>a4b887ef-c750-4859-bfe0-c864e8df9dc9</xr:TypeId>
+						<xr:ValueId>8e05cfdc-8f73-464c-a1ee-b4c6b1f8b3a9</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ОбратнаяСвязь_ОС_В_БГУ_Из_Универ</Name>
+					<Synonym/>
+					<Comment/>
+					<ExternalIntegrationServiceChannelName>Основной::ОбратнаяСвязь.ОС_В_БГУ_Из_Универ</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Receive</MessageDirection>
+					<ReceiveMessageProcessing>Основной_ОбратнаяСвязь_ОС_В_БГУ_Из_УниверОбработкаПолученияСообщения</ReceiveMessageProcessing>
+					<Transactioned>false</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+			<IntegrationServiceChannel uuid="57589352-f1fb-4dee-b883-e7cddd986534">
+				<InternalInfo>
+					<xr:GeneratedType name="IntegrationServiceChannelManager.СБ_ИнтеграцияСШиной.Основной_ОбратнаяСвязь_ОС_Из_БГУ_В_Универ" category="Manager">
+						<xr:TypeId>bcdf5845-be4d-4abe-b7f6-6f0ffdb1fc16</xr:TypeId>
+						<xr:ValueId>c7378de0-1fb0-4159-80c0-c936d5a5da1d</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Основной_ОбратнаяСвязь_ОС_Из_БГУ_В_Универ</Name>
+					<Synonym/>
+					<Comment/>
+					<ExternalIntegrationServiceChannelName>Основной::ОбратнаяСвязь.ОС_Из_БГУ_В_Универ</ExternalIntegrationServiceChannelName>
+					<MessageDirection>Send</MessageDirection>
+					<ReceiveMessageProcessing/>
+					<Transactioned>true</Transactioned>
+				</Properties>
+			</IntegrationServiceChannel>
+		</ChildObjects>
+	</IntegrationService>
+</MetaDataObject>

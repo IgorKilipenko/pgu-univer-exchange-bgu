@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="a534af18-085a-43f8-bb08-b971c189e648">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПриказОбразование" category="Object">
+				<xr:TypeId>0bdc60dd-a947-4b56-9cc6-13560ebea853</xr:TypeId>
+				<xr:ValueId>7accdebf-7537-4ab3-be6f-81faee1f7171</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПриказОбразование" category="Ref">
+				<xr:TypeId>0d570701-c6b4-47ba-9ce9-20538d442178</xr:TypeId>
+				<xr:ValueId>10fe2871-2e5b-4047-a897-7e46b43fb829</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПриказОбразование" category="Selection">
+				<xr:TypeId>b5f394ca-bdc6-4ab3-a703-4b5c760c54f5</xr:TypeId>
+				<xr:ValueId>67e999d8-fdd6-4c64-8e62-9deffd6ce205</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПриказОбразование" category="List">
+				<xr:TypeId>2097411e-0fc8-4a2d-a427-f6df37e5019d</xr:TypeId>
+				<xr:ValueId>59e8e320-6644-4385-b83a-da464c1631f4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПриказОбразование" category="Manager">
+				<xr:TypeId>eab1f089-dd1f-450c-81b6-062dd090a106</xr:TypeId>
+				<xr:ValueId>e98e54cb-a63a-48a7-8f1a-0ea5b159df88</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПриказОбразование</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e4b826aa-a174-4485-94a2-4aedb6c479e3</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="7a269f54-cb6d-405e-8c70-0641581db155">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Факультет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>432ec130-b2f0-4005-9d01-d411420c8164</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5c7e9038-0abd-4d28-951f-31f96cc12136">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Ответственный</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>32d6ae6a-b0a1-4a5f-899a-fb5d6615f7cc</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fceb1563-637c-4af5-aa11-52e0c7898e8e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаНачалаДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2162f6c2-476b-4213-bdc1-b912139ccda2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="35b4b4a1-2fcd-4900-974e-b3839a8d6afe">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидПриказа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>563e0d26-1da3-42dc-a28f-caa8ff0edfe0</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыПриказовОбразование</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="cb7c49b8-023b-4f28-bea1-af490ed035b3">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриказОбразование.ДополнительныеРеквизиты" category="TabularSection">
+						<xr:TypeId>8cf6f955-4388-4ac0-9633-a79e1e0f9d11</xr:TypeId>
+						<xr:ValueId>a50fb423-20a3-4b5a-882d-ffe91b29f43b</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриказОбразование.ДополнительныеРеквизиты" category="TabularSectionRow">
+						<xr:TypeId>39342b13-1058-4a46-8e3e-303813c691fe</xr:TypeId>
+						<xr:ValueId>9d6f5e29-c792-46d0-8905-3cbda78c3e99</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДополнительныеРеквизиты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>145ece8a-1e34-46a7-ab1c-3c867440d58a</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="3907fd3f-d014-49a5-b837-6866eccbfb85">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Свойство</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>c9d302d4-c4dc-4672-97c1-0b0ce76a16bb</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="205ed60e-19b1-4907-9957-1d6f5b2182bd">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Значение</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b6e5e4cd-0e06-49ca-9ba2-3452701c9eee</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:Characteristic.ДополнительныеРеквизитыИСведения</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="87e80d48-bd32-4cdc-9e34-a696f199404a">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыПриказовОбразование" category="Object">
+				<xr:TypeId>e79816fc-481f-43b6-ac3b-2430ff418a34</xr:TypeId>
+				<xr:ValueId>ee6596df-c37f-4aa9-a0af-6133846289d4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыПриказовОбразование" category="Ref">
+				<xr:TypeId>104b0138-2ab9-4603-829b-c38ece2f9d22</xr:TypeId>
+				<xr:ValueId>02e08334-3640-470c-a083-8f1a55d03470</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыПриказовОбразование" category="Selection">
+				<xr:TypeId>986616cc-6569-456c-9405-acd4d27446f1</xr:TypeId>
+				<xr:ValueId>c864f626-33b7-4354-8f14-18511197fbad</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыПриказовОбразование" category="List">
+				<xr:TypeId>20392fc4-67f7-4a04-ad28-3f9299ebe1d0</xr:TypeId>
+				<xr:ValueId>e32caa8e-a7ea-4b0b-86c0-3496bf79dd2c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыПриказовОбразование" category="Manager">
+				<xr:TypeId>e0fe4e92-8b48-427f-b009-c51e9f8e7d02</xr:TypeId>
+				<xr:ValueId>ec44496d-777e-4f20-af2e-f0f1aa4079c8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыПриказовОбразование</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>27f73046-b186-4423-8609-15bd84454e7a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

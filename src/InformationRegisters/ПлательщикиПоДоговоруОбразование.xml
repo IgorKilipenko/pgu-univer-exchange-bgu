@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="769e3e1b-8ed2-4d08-adc9-c04d973b155b">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ПлательщикиПоДоговоруОбразование" category="Record">
+				<xr:TypeId>30c2b44e-1155-444f-8c44-9c869c5434d2</xr:TypeId>
+				<xr:ValueId>6b205fa6-51e6-45d9-a8f0-3c885d3e7bbc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ПлательщикиПоДоговоруОбразование" category="Manager">
+				<xr:TypeId>63ccfb0e-0172-47a2-a2f6-a1f07695064d</xr:TypeId>
+				<xr:ValueId>36bcc381-1332-4fd6-bdee-077b4fb44da0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ПлательщикиПоДоговоруОбразование" category="Selection">
+				<xr:TypeId>7d252297-b0a6-4581-ab85-470ddf8b9d47</xr:TypeId>
+				<xr:ValueId>9573c774-672b-4d49-93e9-af38701a2ca0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ПлательщикиПоДоговоруОбразование" category="List">
+				<xr:TypeId>851a3d4c-e328-4ebd-928a-edb5ed97fb8b</xr:TypeId>
+				<xr:ValueId>1b78011d-8b6c-4cc2-bac8-a2998e8cb536</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ПлательщикиПоДоговоруОбразование" category="RecordSet">
+				<xr:TypeId>af025ba0-a382-42f7-8fc9-665815b1fd0d</xr:TypeId>
+				<xr:ValueId>04796789-6cd0-4319-813b-813da57ddbf3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ПлательщикиПоДоговоруОбразование" category="RecordKey">
+				<xr:TypeId>17329a35-8ddd-453f-b178-57933356a4d3</xr:TypeId>
+				<xr:ValueId>91ea5c51-72ce-4c4f-8442-7c5e63670da9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ПлательщикиПоДоговоруОбразование" category="RecordManager">
+				<xr:TypeId>7505d912-a813-4b27-9b54-a21a3e82998c</xr:TypeId>
+				<xr:ValueId>40e9b91b-f242-4bbb-8273-a82eb41359de</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПлательщикиПоДоговоруОбразование</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4ddbbe33-0afa-46ec-8764-584116926631</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="86712290-c237-442d-a7ef-db96cb817e44">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Договор</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>15a0a50c-24c4-4848-929a-2350ddbe2f21</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Договоры</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="18fb9196-2a37-4ea0-a6d4-ae8278c661e1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Студент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>135d9d54-0e28-4101-ac8b-84048b36a09f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Студенты</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="0227b8bc-73d4-4617-8931-39924ab519a4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>13c61c3c-c00d-493c-a66b-a516d7380f2d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="94c24cbf-72e6-4574-8fb5-37bd16441381">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5a9fdc5e-82be-41b2-899c-e3d19cb7e23a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

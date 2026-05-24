@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="cee4a96b-f255-431b-b3fa-baa4479f2a37">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.НачислениеДоходовБудущихПериодовОбразование" category="Object">
+				<xr:TypeId>b1001f4e-fff2-4880-b140-ed0d481eaeda</xr:TypeId>
+				<xr:ValueId>e81a8016-11bc-4e99-b325-21c3e46762cd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.НачислениеДоходовБудущихПериодовОбразование" category="Ref">
+				<xr:TypeId>b1045889-2e18-488e-9c8a-9d39213cbbb7</xr:TypeId>
+				<xr:ValueId>1d6a54a8-4070-4847-8d01-cde1db64136b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.НачислениеДоходовБудущихПериодовОбразование" category="Selection">
+				<xr:TypeId>ac2237bd-8bb4-4aa0-95d5-3fd2bf6bcb93</xr:TypeId>
+				<xr:ValueId>3a2a7f47-2d05-4670-b595-46c939caf0bd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.НачислениеДоходовБудущихПериодовОбразование" category="List">
+				<xr:TypeId>d3d6bea5-dfeb-4d44-8e44-896f53bd97df</xr:TypeId>
+				<xr:ValueId>5a98b1c3-d03a-4c9f-a22f-f8403fb82cfe</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.НачислениеДоходовБудущихПериодовОбразование" category="Manager">
+				<xr:TypeId>f06fccfb-af42-4cae-b142-7130fb63f787</xr:TypeId>
+				<xr:ValueId>48297e5c-488c-49e7-9aad-67a547aa97fa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>НачислениеДоходовБудущихПериодовОбразование</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>7ef4e15b-bcfb-4311-b38d-00d770963f01</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

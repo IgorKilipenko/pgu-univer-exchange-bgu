@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="e85b5eb4-5658-4842-b4b2-58baace35d93">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Договоры" category="Object">
+				<xr:TypeId>9ef7886e-be56-4546-b8a5-61d5fa55e80e</xr:TypeId>
+				<xr:ValueId>cefc5528-0f89-4d5b-949e-ef320b8462c7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Договоры" category="Ref">
+				<xr:TypeId>eb975943-b5d6-444c-a6b7-7d70d11b0220</xr:TypeId>
+				<xr:ValueId>8822cc54-8457-49f7-afb7-474356664666</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Договоры" category="Selection">
+				<xr:TypeId>46e83f7e-f41f-448d-b0c5-6a5d947af742</xr:TypeId>
+				<xr:ValueId>25f698b6-7cca-48f4-a2b0-698b1c35b106</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Договоры" category="List">
+				<xr:TypeId>de0441fd-4635-4e1d-b65e-30e10adc6b82</xr:TypeId>
+				<xr:ValueId>cfe489cf-2496-4fc6-b430-1c612b535240</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Договоры" category="Manager">
+				<xr:TypeId>a19ae0d1-625d-44b0-a3af-d97b761859e4</xr:TypeId>
+				<xr:ValueId>4c6b8b21-82dd-4561-8fc7-c3475cf7efeb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Договоры</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>02f1f7ca-d38b-43a7-8fdd-dce676677505</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="e361ef24-2c93-49c6-a584-dcafdff9b9c3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НомерДоговора</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>143e38bd-cfa7-4dbe-be25-0c250991de1b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="acd24253-5196-4bf2-b79a-096542fba902">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаДоговора</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>952fab7e-5bb5-45a9-88da-3d0cd26f4b5e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="68e6f2c0-cff2-4782-b2df-0454980fa8a3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВАрхиве</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>792e7895-3394-4a69-9320-4462e5fdc4a8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4a026da3-dae3-45c1-89fb-a026a4a5c502">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2a6ca561-65f2-4297-8781-0b808c3f8834</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="de7e9462-d30d-4d60-9fad-0da2de9f5049">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СБ_ПолнаяСтоимостьОбучения1СУниверситет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cb479eca-0bbd-4cc1-9a60-56dd0b5e965b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="faae6a32-b453-41b4-aba4-e179162c9e5f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e9571e95-952c-43c3-9508-9b482b4e1cb5</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="92520c83-2d75-4fe3-9819-1f62207c1666">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СБ_УровеньПодготовки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f9f04f24-b36a-453e-ac47-1ef33759f032</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СБ_УровниПодготовки</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="54098f36-b679-43a1-b3c2-a73f9c4db370">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаПомещенияВАрхив</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>873b134d-9244-4675-aaa3-b017e7426e2f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a726f83d-6a0f-4844-ac80-0614cd1cdc3f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СБ_ФормаОбучения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>40969e11-5603-4f73-aa19-105a758dc4f6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ФормыОбученияСтудентов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="d61818f9-5906-4441-91e1-2cd208542a30">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.Договоры.Контрагенты" category="TabularSection">
+						<xr:TypeId>718658e9-69c2-4255-a7b9-d68976ec0d6f</xr:TypeId>
+						<xr:ValueId>926ced44-7b19-4a0c-859c-e9ba823ebdc6</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.Договоры.Контрагенты" category="TabularSectionRow">
+						<xr:TypeId>ba8c6840-9855-4ade-9a9d-bff5e1a5b7b3</xr:TypeId>
+						<xr:ValueId>1a47b327-d9db-4fd8-9f46-2cf835610886</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагенты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e1b0e9d4-c915-4a9f-9908-270e60813293</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="d9b7c3d6-c030-4d75-ba0e-6a3597e08293">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Контрагент</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>dee26f1e-64e3-47b3-ad8a-c028b3bdee89</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="63c439ed-bb17-4539-a3f2-62b60c93f369">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.Договоры.СБ_ГрафикПлатежей" category="TabularSection">
+						<xr:TypeId>38adb295-bf9c-474a-bf4f-504f4c654bda</xr:TypeId>
+						<xr:ValueId>a9ab2ad1-b327-4a5d-b926-d5ad55715fdf</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.Договоры.СБ_ГрафикПлатежей" category="TabularSectionRow">
+						<xr:TypeId>0f94ce8b-3c72-4ed8-b0c1-cdfefc3622e8</xr:TypeId>
+						<xr:ValueId>cea0b67c-acc0-4033-aaf8-864b8b213ed9</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СБ_ГрафикПлатежей</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bcfd8f95-1a91-4aa9-882c-b99d356d4ecd</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="2decc151-18be-4d3a-b49b-944c93657afc">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Дата</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>bac181b4-f699-46f2-a8b1-def149a4d9e4</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f9368e9a-c2bb-4d61-89c9-37c51119886a">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ПериодОплаты</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>e95e0836-a14f-4436-b8e6-b46bffac0993</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="34afcf24-c7b7-4c1a-9dfd-c60a00498c67">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ГодОбучения</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>ce73f844-6029-480e-b37d-7482283f41d9</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>20</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="dc401d22-b598-43ca-aa4b-3c7b07a1ffea">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Сумма</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>2ac2a8b9-88f4-4cf2-a176-3f97e39b5c85</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

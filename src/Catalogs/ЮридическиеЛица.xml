@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="9ff0a33b-d980-4239-a883-14e0332987bf">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ЮридическиеЛица" category="Object">
+				<xr:TypeId>c8790d2c-65ee-4574-86ba-59d90d1b82d9</xr:TypeId>
+				<xr:ValueId>3c9a9416-245d-4bde-a621-ade53d731756</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ЮридическиеЛица" category="Ref">
+				<xr:TypeId>8e3ee3aa-22da-4b4e-9b84-e17c1112b137</xr:TypeId>
+				<xr:ValueId>227990da-5d2f-4616-849c-ae3eb94078ca</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ЮридическиеЛица" category="Selection">
+				<xr:TypeId>29fed4f0-a4b5-487f-90bf-111b46d8cd26</xr:TypeId>
+				<xr:ValueId>99def8a7-47a1-4093-9143-767bbe44470e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ЮридическиеЛица" category="List">
+				<xr:TypeId>35a6113c-7de1-46f6-a377-9deb35114572</xr:TypeId>
+				<xr:ValueId>2e54109f-ff37-45b9-b201-8f710c29395e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ЮридическиеЛица" category="Manager">
+				<xr:TypeId>d8a70dbd-b3ef-44a9-9f48-352825575f36</xr:TypeId>
+				<xr:ValueId>e316fd8a-4a09-41e0-9a4e-4ff9d18a123c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЮридическиеЛица</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>27b33b9e-edcc-49ec-9634-2a0a3a01fc40</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="13e300b4-c8bb-40bf-b0f8-1367ae5b0f8b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИНН</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>95d549f3-3609-4469-881f-102fd42932a3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>12</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="74888221-2989-464d-bdcd-9ed439c35d56">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КПП</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>217bfb92-4420-472b-aa1c-d38e421f6a0b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>9</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

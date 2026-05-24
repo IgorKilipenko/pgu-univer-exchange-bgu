@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="f00a8807-694d-4959-8f52-3625015d98cd">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ГражданствоФизическихЛиц" category="Record">
+				<xr:TypeId>50222a3e-4ec1-4c3c-b840-9fb3cd3d6aae</xr:TypeId>
+				<xr:ValueId>d7578667-7feb-4cbd-a7e2-ad6e87d3b0c3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ГражданствоФизическихЛиц" category="Manager">
+				<xr:TypeId>e7cbb652-c4dc-4cba-9766-189e8b8247e5</xr:TypeId>
+				<xr:ValueId>0dd76b31-5a13-44e1-8c18-fc06d13a0ca4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ГражданствоФизическихЛиц" category="Selection">
+				<xr:TypeId>ce72f6a5-52f8-415b-9fb3-5f516e0f941e</xr:TypeId>
+				<xr:ValueId>a2fce3b5-3689-4141-abee-3ab5451f0257</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ГражданствоФизическихЛиц" category="List">
+				<xr:TypeId>58838ac9-57f7-4be4-a184-329fedced7b8</xr:TypeId>
+				<xr:ValueId>be2955f1-0ea0-49c6-9b89-43508fa74d79</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ГражданствоФизическихЛиц" category="RecordSet">
+				<xr:TypeId>c004358e-44cd-4fd1-ad49-8f4ab4530577</xr:TypeId>
+				<xr:ValueId>89fbd425-a75f-42ce-aae7-5d287cc141ab</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ГражданствоФизическихЛиц" category="RecordKey">
+				<xr:TypeId>7b78985f-2f6f-4f52-b90d-f212e8d9d61b</xr:TypeId>
+				<xr:ValueId>7a2616c3-78dc-4c4a-884e-59f71b1100ed</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ГражданствоФизическихЛиц" category="RecordManager">
+				<xr:TypeId>2479cc2d-5d95-4e2a-8017-1d34195a1ff0</xr:TypeId>
+				<xr:ValueId>5016ffc3-e52f-45d1-a1f7-140c6c0c38b8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ГражданствоФизическихЛиц</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6945ad1e-0156-4871-be53-1490e1967f34</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="eeed4bd3-9408-49b8-bb74-56ac61f3c9c3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Страна</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4608e353-2c6f-4e37-a982-0d0b66ce9cdd</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтраныМира</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="2a71de16-824c-4d19-9bbf-0810588ca9c5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ФизическоеЛицо</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>edd9f109-2446-4ae3-92bd-25c044333b0a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>
