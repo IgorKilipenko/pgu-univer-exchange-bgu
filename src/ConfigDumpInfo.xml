@@ -62,6 +62,8 @@
 			<Metadata name="Catalog.ЮридическиеЛица.Attribute.КПП" id="74888221-2989-464d-bdcd-9ed439c35d56"/>
 		</Metadata>
 		<Metadata name="ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения" id="85ca136e-79f3-40cd-9097-b4a739ac3215" configVersion="8307341543269f802d583d583adf8c756c626cf3"/>
+		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1" configVersion="d30e5e66e9b74b1f285f84112d5124ce6e2fa983"/>
+		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный.Module" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1.0" configVersion="198cdf3dd572b9119e0d067fc37b23ab4d3b5273"/>
 		<Metadata name="CommonModule.СБ_РаботаСФормамиСправочников" id="abb98944-be7d-48f1-9827-80834c69734e" configVersion="fe0f2e177c8dbb2bca3be7ddd8d7a2044cd1cae0"/>
 		<Metadata name="CommonModule.СБ_РаботаСФормамиСправочников.Module" id="abb98944-be7d-48f1-9827-80834c69734e.0" configVersion="a7878bc5fad1f71eb62eb2debe6f4b26b0b1fb8f"/>
 		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал" id="67a2443e-c51e-409d-917a-395b82a678e8" configVersion="76b56d8fa3a6c20fb8cfa8996a22b37711eb45d9"/>
@@ -69,12 +71,12 @@
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f" configVersion="801c8729bf567837c8237d19b65365c504e80138"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус.Module" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f.0" configVersion="66a557cb7572005e431c63c01c1950762883a6ce"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46" configVersion="febd3dfa189e9713fbc05c82ee8a3c8ed540e93d"/>
-		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="8bdf4ec3b6a3452f9feedf717925bf14f3ffe746"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="4ae6db95f19b57564889cd3b2d2e1871633ffcb3"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности" id="9026520b-fe53-401e-b427-df8ba9b79699" configVersion="7e2804c954ec901c5f49d5dc04cb54d89ead6202"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="0049c8b7b8caae9c4db07ae803f780569857737d"/>
 		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
 		<Metadata name="CommonPicture.СостояниеПользователя05" id="d6f57209-489e-4c49-8ca0-313e93c9b0ba" configVersion="ebd0953b5cf3372c21006c44e36ade7653d7380b"/>
-		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="be10ff9608e4b514e68d66193b7f1ac6b1daeb35"/>
+		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="defb6e408b05bff49942d0dcbaa5372f5d6861f7"/>
 		<Metadata name="Constant.СБ_Шина_ДлительностьХраненияЗаписейВРегистреОчереди" id="02db6eaa-e11d-499a-b9f0-dff0bda3ed59" configVersion="dfa8688804323b1d2e77df92c54486f96f319381"/>
 		<Metadata name="Constant.СБ_Шина_КодОтправителя" id="da4c2502-1dbc-42e8-b029-cdcffa439f76" configVersion="93d16a13a081e5781ce34dbd5e0d81b700bf841e"/>
 		<Metadata name="Constant.СБ_Шина_ПользовательДляЗадачКритическихОшибокШины" id="5e0cda90-e530-48a3-8ee9-d56eed9ef862" configVersion="71e1b2ade74f4c9120e7d6ef898ed98d6a83ba69"/>

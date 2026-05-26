@@ -89,6 +89,7 @@
 			<CommonModule>СБ_Шина_ОбменУниверситет</CommonModule>
 			<CommonModule>СБ_Шина_ОбменКампус</CommonModule>
 			<CommonModule>СБ_РаботаСФормамиСправочников</CommonModule>
+			<CommonModule>ГП_СопоставлениеОбъектовУниверситетСлужебный</CommonModule>
 			<EventSubscription>СБ_Шина_ОчередьСообщений_ПриЗаписи</EventSubscription>
 			<EventSubscription>СБ_Шина_ОтправитьСостояниеОбработки_ПриЗаписи</EventSubscription>
 			<ScheduledJob>СБ_Шина_ВыполнитьОбработку</ScheduledJob>
