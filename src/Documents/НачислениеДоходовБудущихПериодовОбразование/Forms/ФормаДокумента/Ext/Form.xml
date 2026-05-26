@@ -18,7 +18,7 @@
 		</ChildItems>
 	</AutoCommandBar>
 	<Events>
-		<Event name="AfterWrite" callType="After">СБ_ПослеЗаписиПосле</Event>
+		<Event name="047d4d09-961c-4bdc-8519-eef10674c35b" callType="After">СБ_ПослеЗаписиПосле</Event>
 		<Event name="OnCreateAtServer" callType="After">СБ_ПриСозданииНаСервереПосле</Event>
 	</Events>
 	<ChildItems>
