@@ -6,7 +6,7 @@
 		<Metadata name="Catalog.ВидыКонтактнойИнформации" id="62af8b21-ea1d-48ba-8f2d-acc950880354" configVersion="376a1654f78c013e6f23f1ad615c0bd3c638eb5c"/>
 		<Metadata name="Catalog.ВидыКонтактнойИнформации.Predefined" id="62af8b21-ea1d-48ba-8f2d-acc950880354.1c" configVersion="cdc1255f8affaff3d8ef58c7a3748ec3c1b5965f"/>
 		<Metadata name="Catalog.ВидыПриказовОбразование" id="87e80d48-bd32-4cdc-9e34-a696f199404a" configVersion="46f8a73f8864a3f71943d3480176edfac015ba23"/>
-		<Metadata name="Catalog.Договоры" id="e85b5eb4-5658-4842-b4b2-58baace35d93" configVersion="ca896deb1def586cbd42023dd5bb97e9892ebee0">
+		<Metadata name="Catalog.Договоры" id="e85b5eb4-5658-4842-b4b2-58baace35d93" configVersion="1a7f531011b8c88c86558016e20a8aa622156170">
 			<Metadata name="Catalog.Договоры.Attribute.ГП_ДатаАктуализацииГрафикаПлатежей" id="18c7d133-577c-4d0a-9f93-53a56ce9153e"/>
 			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей.Attribute.Дата" id="2decc151-18be-4d3a-b49b-944c93657afc"/>
 			<Metadata name="Catalog.Договоры.TabularSection.СБ_ГрафикПлатежей.Attribute.ГодОбучения" id="34afcf24-c7b7-4c1a-9dfd-c60a00498c67"/>
@@ -76,7 +76,7 @@
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="0049c8b7b8caae9c4db07ae803f780569857737d"/>
 		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
 		<Metadata name="CommonPicture.СостояниеПользователя05" id="d6f57209-489e-4c49-8ca0-313e93c9b0ba" configVersion="ebd0953b5cf3372c21006c44e36ade7653d7380b"/>
-		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="b7616b90e1899d4ef5cabba35ac04c5806a531a4"/>
+		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="3a59dbb5918e4ea26a948e3cb0be540e95eff3b7"/>
 		<Metadata name="Constant.СБ_Шина_ДлительностьХраненияЗаписейВРегистреОчереди" id="02db6eaa-e11d-499a-b9f0-dff0bda3ed59" configVersion="dfa8688804323b1d2e77df92c54486f96f319381"/>
 		<Metadata name="Constant.СБ_Шина_КодОтправителя" id="da4c2502-1dbc-42e8-b029-cdcffa439f76" configVersion="93d16a13a081e5781ce34dbd5e0d81b700bf841e"/>
 		<Metadata name="Constant.СБ_Шина_ПользовательДляЗадачКритическихОшибокШины" id="5e0cda90-e530-48a3-8ee9-d56eed9ef862" configVersion="71e1b2ade74f4c9120e7d6ef898ed98d6a83ba69"/>
