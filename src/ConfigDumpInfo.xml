@@ -71,12 +71,12 @@
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f" configVersion="801c8729bf567837c8237d19b65365c504e80138"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус.Module" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f.0" configVersion="66a557cb7572005e431c63c01c1950762883a6ce"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46" configVersion="febd3dfa189e9713fbc05c82ee8a3c8ed540e93d"/>
-		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="b97485ffc3ad50b9d692758b5ead550c3915a6c8"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="cbb0b57b1f5e303092abfd57ac21239ae7197e73"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности" id="9026520b-fe53-401e-b427-df8ba9b79699" configVersion="7e2804c954ec901c5f49d5dc04cb54d89ead6202"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="0049c8b7b8caae9c4db07ae803f780569857737d"/>
 		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
 		<Metadata name="CommonPicture.СостояниеПользователя05" id="d6f57209-489e-4c49-8ca0-313e93c9b0ba" configVersion="ebd0953b5cf3372c21006c44e36ade7653d7380b"/>
-		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="d4d98c9225c0939a0c7c7ed8946ccc1982d8aaa8"/>
+		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="e3e5bbdd3ee55394d70813dcfc6c30cd466e1d39"/>
 		<Metadata name="Constant.СБ_Шина_ДлительностьХраненияЗаписейВРегистреОчереди" id="02db6eaa-e11d-499a-b9f0-dff0bda3ed59" configVersion="dfa8688804323b1d2e77df92c54486f96f319381"/>
 		<Metadata name="Constant.СБ_Шина_КодОтправителя" id="da4c2502-1dbc-42e8-b029-cdcffa439f76" configVersion="93d16a13a081e5781ce34dbd5e0d81b700bf841e"/>
 		<Metadata name="Constant.СБ_Шина_ПользовательДляЗадачКритическихОшибокШины" id="5e0cda90-e530-48a3-8ee9-d56eed9ef862" configVersion="71e1b2ade74f4c9120e7d6ef898ed98d6a83ba69"/>
