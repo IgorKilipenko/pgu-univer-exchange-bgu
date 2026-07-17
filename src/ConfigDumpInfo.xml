@@ -64,8 +64,8 @@
 		<Metadata name="ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения" id="85ca136e-79f3-40cd-9097-b4a739ac3215" configVersion="8307341543269f802d583d583adf8c756c626cf3"/>
 		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1" configVersion="d30e5e66e9b74b1f285f84112d5124ce6e2fa983"/>
 		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный.Module" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1.0" configVersion="39575306d49cadbb7f0901d9f01445665c60fdb3"/>
-		<Metadata name="CommonModule.СБ_РаботаСФормамиСправочников" id="abb98944-be7d-48f1-9827-80834c69734e" configVersion="d092db430b2f7f3a98374a9cc62a2266236ad135"/>
-		<Metadata name="CommonModule.СБ_РаботаСФормамиСправочников.Module" id="abb98944-be7d-48f1-9827-80834c69734e.0" configVersion="98c58ec69a80be7a6cccb066b31348c4fd897239"/>
+		<Metadata name="CommonModule.СБ_РаботаСФормамиСправочников" id="abb98944-be7d-48f1-9827-80834c69734e" configVersion="fe0f2e177c8dbb2bca3be7ddd8d7a2044cd1cae0"/>
+		<Metadata name="CommonModule.СБ_РаботаСФормамиСправочников.Module" id="abb98944-be7d-48f1-9827-80834c69734e.0" configVersion="8a7bb2a5df95564a1dbf9ec549175bf385187f5c"/>
 		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал" id="67a2443e-c51e-409d-917a-395b82a678e8" configVersion="76b56d8fa3a6c20fb8cfa8996a22b37711eb45d9"/>
 		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал.Module" id="67a2443e-c51e-409d-917a-395b82a678e8.0" configVersion="4ff7b0042b07125f8cdf95b06b48b57ced5f2d49"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f" configVersion="801c8729bf567837c8237d19b65365c504e80138"/>
@@ -76,7 +76,7 @@
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="0049c8b7b8caae9c4db07ae803f780569857737d"/>
 		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
 		<Metadata name="CommonPicture.СостояниеПользователя05" id="d6f57209-489e-4c49-8ca0-313e93c9b0ba" configVersion="ebd0953b5cf3372c21006c44e36ade7653d7380b"/>
-		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="22e601527ef9927a348937438d6f943b1836becb"/>
+		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="339224bc3293a231379154018bde16e6bb91fe1d"/>
 		<Metadata name="Constant.СБ_Шина_ДлительностьХраненияЗаписейВРегистреОчереди" id="02db6eaa-e11d-499a-b9f0-dff0bda3ed59" configVersion="dfa8688804323b1d2e77df92c54486f96f319381"/>
 		<Metadata name="Constant.СБ_Шина_КодОтправителя" id="da4c2502-1dbc-42e8-b029-cdcffa439f76" configVersion="93d16a13a081e5781ce34dbd5e0d81b700bf841e"/>
 		<Metadata name="Constant.СБ_Шина_ПользовательДляЗадачКритическихОшибокШины" id="5e0cda90-e530-48a3-8ee9-d56eed9ef862" configVersion="71e1b2ade74f4c9120e7d6ef898ed98d6a83ba69"/>
