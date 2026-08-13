@@ -76,7 +76,7 @@
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="0049c8b7b8caae9c4db07ae803f780569857737d"/>
 		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
 		<Metadata name="CommonPicture.СостояниеПользователя05" id="d6f57209-489e-4c49-8ca0-313e93c9b0ba" configVersion="ebd0953b5cf3372c21006c44e36ade7653d7380b"/>
-		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="0cc59761a0c43d3e80373272ddea1081ed21b779"/>
+		<Metadata name="Configuration.СБ_Шина" id="fec4dce0-908e-4b45-b8ee-47993f893e34" configVersion="59301c5bd59756c6107d19cac5a88b8e5a4c20b8"/>
 		<Metadata name="Constant.СБ_Шина_ДлительностьХраненияЗаписейВРегистреОчереди" id="02db6eaa-e11d-499a-b9f0-dff0bda3ed59" configVersion="dfa8688804323b1d2e77df92c54486f96f319381"/>
 		<Metadata name="Constant.СБ_Шина_КодОтправителя" id="da4c2502-1dbc-42e8-b029-cdcffa439f76" configVersion="93d16a13a081e5781ce34dbd5e0d81b700bf841e"/>
 		<Metadata name="Constant.СБ_Шина_ПользовательДляЗадачКритическихОшибокШины" id="5e0cda90-e530-48a3-8ee9-d56eed9ef862" configVersion="71e1b2ade74f4c9120e7d6ef898ed98d6a83ba69"/>
