@@ -62,13 +62,13 @@
 		</Metadata>
 		<Metadata name="ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения" id="85ca136e-79f3-40cd-9097-b4a739ac3215" configVersion="8307341543269f802d583d583adf8c756c626cf3"/>
 		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1" configVersion="d30e5e66e9b74b1f285f84112d5124ce6e2fa983"/>
-		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный.Module" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1.0" configVersion="39575306d49cadbb7f0901d9f01445665c60fdb3"/>
+		<Metadata name="CommonModule.ГП_СопоставлениеОбъектовУниверситетСлужебный.Module" id="fc72378e-1ed9-4cc6-9bc5-a3fa9c69dea1.0" configVersion="372b27f50672f194b64601be952e1e431c5c6889"/>
 		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал" id="67a2443e-c51e-409d-917a-395b82a678e8" configVersion="76b56d8fa3a6c20fb8cfa8996a22b37711eb45d9"/>
 		<Metadata name="CommonModule.СБ_Шина_ВспомогательныйФункционал.Module" id="67a2443e-c51e-409d-917a-395b82a678e8.0" configVersion="2d87790a42d599021e31ffd1ed67154dc81f27b6"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f" configVersion="801c8729bf567837c8237d19b65365c504e80138"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменКампус.Module" id="1194a4ab-dda8-46f2-b997-a0d1cd30f96f.0" configVersion="66a557cb7572005e431c63c01c1950762883a6ce"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46" configVersion="febd3dfa189e9713fbc05c82ee8a3c8ed540e93d"/>
-		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="c7df695d3388181a47ca83101b20a0b79e7149eb"/>
+		<Metadata name="CommonModule.СБ_Шина_ОбменУниверситет.Module" id="b1c9166b-fd42-4eed-93ad-315f14ce6c46.0" configVersion="8f725a41b5074616090532f3920d69351606447b"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности" id="9026520b-fe53-401e-b427-df8ba9b79699" configVersion="7e2804c954ec901c5f49d5dc04cb54d89ead6202"/>
 		<Metadata name="CommonModule.СБ_Шина_ОбщиеВозможности.Module" id="9026520b-fe53-401e-b427-df8ba9b79699.0" configVersion="26d372eeb7f97d9d3cbffed28034ccfc1133707d"/>
 		<Metadata name="CommonPicture.СостояниеПользователя02" id="a15eb797-7bec-4444-9633-982eeb7d54be" configVersion="d9415bf868c27ad83327beb0710632499ef74fd0"/>
